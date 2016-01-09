@@ -8,6 +8,7 @@ If you feel like you have a stake in this effort please add your name to this li
 * [pkobrien](https://github.com/pkobrien)
 * [seancorfield](https://github.com/seancorfield)
 * [shanekilkelly](https://github.com/ShaneKilkelly)
+* [chrishowejones](https://github.com/chrishowejones)
 * you... ?
 
 # What?
