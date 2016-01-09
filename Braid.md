@@ -1,0 +1,1 @@
+The folks working on Braid have graciously offered a variety of things so I will let them talk about that on this page. It might be the case that Braid isn't a good fit for our requirements, but we certainly want to work with and encourage their efforts as well.
