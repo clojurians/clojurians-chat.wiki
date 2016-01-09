@@ -29,6 +29,7 @@ such proprietary platforms.
 - Able to support at least 5k users without falling over
 - Must provide complete archive of activity
 - Mobile-friendly layout
+- Should be scriptable/botable
 - Easily deployable (should be possible to have a one-click-install button like on Digital Ocean)
 - ???
 
