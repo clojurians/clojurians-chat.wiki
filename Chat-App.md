@@ -48,7 +48,7 @@ such proprietary platforms.
 
 - Performance
   - If this app brings a phone browser to a grinding halt, it's not going to work out
-  - ditto for the server, ideally it should be possible to deploy on a $5 Digital Ocean VPS
+  - ditto for the server, ideally it should be possible to deploy on a $5 Digital Ocean VPS (I think this is unnecessarily restrictive - cfleming)
 
 
 # Where?
@@ -69,6 +69,7 @@ The Case Against Slack:
 - Slack-the-company has decalred the do not intend to support OSS communities as a valid use-case
 - Thus, it is possible/likely that Slack will change their terms of use in the future in ways which make
 large OSS communities on the platform untenable
+- Slack's current free plan only allows access to the most recent 10k messages. Due to the size of the community this is about a day's messages right now, and presumably this will get worse over time. Various archiving hacks exist, but they're currently a violation of the Slack ToS and put the whole community at risk of being shut down. They also can't archive private conversations.
 - ???
 
 The Case For Inventing Our Own Wheel:
@@ -79,12 +80,18 @@ The Case For Inventing Our Own Wheel:
   - An excellent showcase of the power of the language
   - A great tool for building the Clojurians community as it builds its own platform
 
+The Devil's advocate against inventing our own wheel:
+
+- It's a big project and we're all very busy.
+- There are reasonable OSS options we could self-host (Mattermost, Zulip), they're just not clj(s)
 
 # How?
 
 ## Tech
 
 Clojure on the server, Clojurescript on the client. All other technologies should be chosen on their ability to meet a particular need of the project. Our tech stack should be as simple as it _can be_, while being as complex as big as it _needs to be_. We should refrain from throwing a technology/library into the stack "just because".
+
+Whether it should use datomic is an open question due to licensing.
 
 ## Organisation
 
