@@ -24,6 +24,7 @@ such proprietary platforms.
   - Code highlighting
   - Easy signup workflow
   - Smart-links (should inline gifs if a gif link is pasted, smart previews of linked articles)
+  - Search (ideally full-text clever search of entire archive)
   - Image support
   - Notifications
   - Integrations (git, etc)
@@ -39,8 +40,16 @@ such proprietary platforms.
 - Mobile clients (arguable should be in the main goals)
 - ???
 
+## Practical Considerations
+
+- Performance
+  - If this app brings a phone browser to a grinding halt, it's not going to work out
+  - ditto for the server, ideally it should be possible to deploy on a $5 Digital Ocean VPS
+
+
 # Where?
 
+The Internet.
 
 
 # When?
@@ -48,5 +57,14 @@ such proprietary platforms.
 April 15 at Clojure/west 2016
 
 # Why?
+
+The Case Against Slack:
+
+- Slack is proprietary and closed
+- Slack is a for-profit company controlled by the whims of its investors
+- Slack-the-company has decalred the do not intend to support OSS communities as a valid use-case
+- Thus, it is possible/likely that Slack will change their terms of use in the future in ways which make
+large OSS communities on the platform untenable
+- ???
 
 # How?
