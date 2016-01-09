@@ -1,10 +1,11 @@
 # Who?
 
-adulteratedjedi
-cfleming
-mfikes
-pkobrien
-seancorfield
+* [adulteratedjedi](https://github.com/adulteratedjedi)
+* [cfleming](https://github.com/cfleming)
+* [mfikes](https://github.com/mfikes)
+* [pkobrien](https://github.com/pkobrien)
+* [seancorfield](https://github.com/seancorfield)
+* you... ?
 
 # What?
 
