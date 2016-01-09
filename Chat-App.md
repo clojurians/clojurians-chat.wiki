@@ -72,7 +72,7 @@ The Case For Inventing Our Own Wheel:
 - The Clojurians are clever and passionate people.
 - The world could do with a (or indeed several) truly OSS Slack clone.
 - A Clojure-based Slack clone would be:
-  1 - An excellent showcase of the power of the language
-  2 - A great tool for building the Clojurians community as it builds its own platform
+  - An excellent showcase of the power of the language
+  - A great tool for building the Clojurians community as it builds its own platform
 
 # How?
