@@ -26,6 +26,7 @@ such proprietary platforms.
   - Smart-links (should inline gifs if a gif link is pasted, smart previews of linked articles)
   - Image support
   - Notifications
+  - Integrations (git, etc)
 - Able to support at least 5k users without falling over
 - Must provide complete archive of activity
 - Mobile-friendly layout
