@@ -10,7 +10,34 @@
 
 # What?
 
+An open-source chat application built in Clojure(script), as a replacement for Slack and other
+such proprietary platforms.
+
+## Goals
+
+- Slack-alike functionality
+  - Organisation/channel based chat rooms.
+  - Direct messages
+  - Avatars
+  - Emoji
+  - File uploads
+  - Code highlighting
+  - Easy signup workflow
+  - Smart-links (should inline gifs if a gif link is pasted, smart previews of linked articles)
+  - Image support
+  - Notifications
+- Able to support at least 5k users without falling over
+- Mobile-friendly layout
+- ???
+
+## Nice-to-haves
+
+- Mobile clients (arguable should be in the main goals)
+- ???
+
 # Where?
+
+
 
 # When?
 
