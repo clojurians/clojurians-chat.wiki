@@ -1,0 +1,1 @@
+It gets old answering the same question over and over again so if we ask our questions here and folks add answers to questions then we have a single place to send everyone to see questions and answers. Cool, right?
