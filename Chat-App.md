@@ -5,6 +5,7 @@
 * [mfikes](https://github.com/mfikes)
 * [pkobrien](https://github.com/pkobrien)
 * [seancorfield](https://github.com/seancorfield)
+* [shanekilkelly](https://github.com/ShaneKilkelly)
 * you... ?
 
 # What?
