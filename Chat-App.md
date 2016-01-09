@@ -1,5 +1,7 @@
 # Who?
 
+If you feel like you have a stake in this effort please add your name to this list so we know that you feel this way. This doesn't imply a commitment or seniority or anything other than that you are involved and want to be kept in the loop. If you also have time to help out, even better. But serious interest is enough.
+
 * [adulteratedjedi](https://github.com/adulteratedjedi)
 * [cfleming](https://github.com/cfleming)
 * [mfikes](https://github.com/mfikes)
