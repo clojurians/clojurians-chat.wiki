@@ -1,11 +1,19 @@
-Who?
+# Who?
 
-What?
+adulteratedjedi
+cfleming
+mfikes
+pkobrien
+seancorfield
 
-Where?
+# What?
 
-When?
+# Where?
 
-Why?
+# When?
 
-How?
+April 15 at Clojure/west 2016
+
+# Why?
+
+# How?
