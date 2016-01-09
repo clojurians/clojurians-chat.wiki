@@ -80,7 +80,7 @@ The Case For Inventing Our Own Wheel:
 
 ## Tech
 
-Clojure on the server, Clojurescript on the client. All other technologies should be chosen on their ability to meet a particular need of the project.
+Clojure on the server, Clojurescript on the client. All other technologies should be chosen on their ability to meet a particular need of the project. Our tech stack should be as simple as it _can be_, while being as complex as big as it _needs to be_. We should refrain from throwing a technology/library into the stack "just because".
 
 ## Organisation
 
