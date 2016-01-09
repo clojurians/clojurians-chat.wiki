@@ -1,4 +1,4 @@
-My handle is listed on the list of interested people and this is my page. I can write whatever I want. And you can too.
+My handle is listed on the list of interested people and this is my page. I can write whatever I want. And you can too. [If someone knows how to link references to my handle on other pages to this page instead of my github account please do so and if you don't mind add a link to my github account on this page somewhere. Thanks.]
 
 Community is important to me because I've been programming for 30 years and I've learned that for me, half the battle is the language, and the other half is the community. And I want the best of both. That makes me happy. And I'm willing to do my part to have a healthy, active, vibrant, caring, smart, polite, funny, diverse, supportive group of people in my programming community. I'm happy to pitch in on just about any effort that will attract or retain these people, because I know that I am rewarded tenfold by doing so.
 
