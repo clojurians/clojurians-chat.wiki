@@ -75,4 +75,15 @@ The Case For Inventing Our Own Wheel:
   - An excellent showcase of the power of the language
   - A great tool for building the Clojurians community as it builds its own platform
 
+
 # How?
+
+## Tech
+
+Clojure on the server, Clojurescript on the client. All other technologies should be chosen on their ability to meet a particular need of the project.
+
+## Organisation
+
+???
+
+
