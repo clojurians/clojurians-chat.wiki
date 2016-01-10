@@ -5,7 +5,7 @@ A while ago (late 2015) slack [closed down the reactiflux community](https://fac
 
 We're worried about slack doing the same thing that they did to reactiflux to the clojurians group. There's some [other reasons](https://github.com/clojurians/clojurians-chat/wiki/Chat-App#why) we're interested in moving (mostly chat history and general anxiety around how slack's business model might affect communities like ours).
 
-Paying for slack is almost entirely untenable due to the cost involved (several hundred thousands annually), and they don't seem to be particularly interested in our use case.
+Paying for slack is almost entirely untenable due to the cost involved (several hundred thousands annually), and they don't seem to be particularly interested in our use case. Also, requiring members to pay for themselves violates our goal of inclusivity.
 
 What are we going to do?
 ------------------------
