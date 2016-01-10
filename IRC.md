@@ -31,6 +31,8 @@ Just because one implementation of a bridge does not handle multimedia integrati
 
 ​Also, "fake handles" might not be an issue: why not just clone whichever handle the person is using on whichever side to the other side (unless there is a collision and then just append _N)?
 
+And, regarding the potential for abuse/trolls from the IRC side polluting the "nice UX" side-- I would expect that the IRC channels themselves are already moderated/supervised so this wouldn't be an issue any more so than it already is for the IRC folks.
+
 # IRC vs something else
 
 Discussion from HN here: https://news.ycombinator.com/item?id=10494224
