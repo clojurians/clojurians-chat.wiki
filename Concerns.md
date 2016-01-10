@@ -6,7 +6,8 @@ We will probably consolidate and prioritize concerns that people have at some po
 
 Is there going to be a monetary cost to be a user? I can't afford to pay for chat, or I have a philosophical or moral objection to money or the idea of charging for this service.
 
-> I don't think it's unreasonable to ask consistently active users to help support the service. I support [Grimoire](http://conj.io) on the basis of a handful of users who elect to donate between $1 and $5/mo. While I concede that getting started should be free, the notion that it _needs_ to be free is pretty outlandish. There are concrete costs to the developers and administrators in terms of their time, as well financial costs of running the service. I think it's more than reasonable to expect and request some service charge. ~ arrdem
+## C1
+I don't think it's unreasonable to ask consistently active users to help support the service. I support [Grimoire](http://conj.io) on the basis of a handful of users who elect to donate between $1 and $5/mo. While I concede that getting started should be free, the notion that it _needs_ to be free is pretty outlandish. There are concrete costs to the developers and administrators in terms of their time, as well financial costs of running the service. I think it's more than reasonable to expect and request some service charge. ~ arrdem
 
 # Q2
 
