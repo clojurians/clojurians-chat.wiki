@@ -6,7 +6,7 @@ A: Impending [Slackpocalypse](https://github.com/clojurians/clojurians-chat/wiki
 
 Q: Can't we just pay for Slack?
 
-A: ?
+A: The cost is prohibitive and against the ideals of the community, which includes not excluding anyone.
 
 Q: We don't really need archives, do we? They're nice, but not necessary.
 
