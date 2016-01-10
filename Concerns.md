@@ -15,3 +15,9 @@ I want to offer financial support for this effort because it is important to me 
 ---
 
 Who is going to host this chat service? How is hosting going to be paid for? Is it going to be secured against hackers and evil elements, like denial of service attacks? These things all take resources of time, skill, and money. How is that going to be handled in a safe, secure, professional manner so we don't have performance, security and other problems. If this succeeds and is popular it is going to have to be able to support that growth and handle those loads or it won't be any good.
+
+---
+
+Just a note for discussion, I don't know how many of you use lobste.rs, but I'm ​_highly_​ opposed to having whatever it is we switch to be truly open access.
+
+---
