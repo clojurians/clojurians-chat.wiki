@@ -42,3 +42,7 @@ See the existing [Code of Conduct](/Code-Of-Conduct)
 #Q8
 
 What is the choice/succession mechanism for administrators?
+
+#Q9
+
+Who gets to run bots? Where do bots get to post? Who has oversight of bots to make sure they don't do arbitrary and rude things like ignore particular people, post spam or otherwise detract from the community?
