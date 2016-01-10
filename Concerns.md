@@ -18,7 +18,7 @@ Who is going to host this chat service? How is hosting going to be paid for? Is 
 
 ---
 
-Just a note for discussion, I don't know how many of you use lobste.rs, but I'm ​_highly_​ opposed to having whatever it is we switch to be truly open access. 
+Just a note for discussion, I don't know how many of you use lobste.rs (see [login page](https://lobste.rs/login)), but I'm ​_highly_​ opposed to having whatever it is we switch to be truly open access. 
 
 I think that the history of IRC servers and IRC drama is evidence enough that if we offer a properly open chat platform, it will eventually be abused and used to harass people in manners which the unfortunate administrators will have great difficulty responding to. I think that the Lobsters approach of making you get an invite from an existing user is interesting in that it means you can't just spam smurf accounts and there is a chain of accountability in the case of a user who invites multiple abusive accounts to prevent such abuse.
 
