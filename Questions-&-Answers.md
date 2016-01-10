@@ -2,7 +2,7 @@ It gets old answering the same question over and over again so if we ask our que
 
 Q: Why are we doing this? We like Slack. Why not just stay with Slack?
 
-A: ?
+A: Impending [Slackpocalypse](https://github.com/clojurians/clojurians-chat/wiki/Slackpocalypse)
 
 Q: Can't we just pay for Slack?
 
