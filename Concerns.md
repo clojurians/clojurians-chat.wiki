@@ -11,3 +11,7 @@ Is it realistic to think that an unpaid community effort will succeed? Aren't yo
 ---
 
 I want to offer financial support for this effort because it is important to me and/or my business but I don't know how to do that and I certainly don't want to give my hard earned money to someone I don't trust so why don't you have some trustworthy third-party organization like one of those OSS non-profits provide financial oversight and make it easy for me to donate funds for hosting and admin costs?
+
+---
+
+Who is going to host this chat service? How is hosting going to be paid for? Is it going to be secured against hackers and evil elements, like denial of service attacks? These things all take resources of time, skill, and money. How is that going to be handled in a safe, secure, professional manner so we don't have performance, security and other problems. If this succeeds and is popular it is going to have to be able to support that growth and handle those loads or it won't be any good.
