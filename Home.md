@@ -10,7 +10,7 @@ The Case Against Slack:
 
 - Slack is proprietary and closed
 - Slack is a for-profit company controlled by the whims of its investors
-- Slack-the-company has decalred the do not intend to support OSS communities as a valid use-case
+- Slack-the-company has declared they do not intend to support OSS communities as a valid use-case
 - Thus, it is possible/likely that Slack will change their terms of use in the future in ways which make
 large OSS communities on the platform untenable
 - Slack's current free plan only allows access to the most recent 10k messages. Due to the size of the community this is about a day's messages right now, and presumably this will get worse over time. Various archiving hacks exist, but they're currently a violation of the Slack ToS and put the whole community at risk of being shut down. They also can't archive private conversations.
