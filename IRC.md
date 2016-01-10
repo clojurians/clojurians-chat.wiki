@@ -2,7 +2,7 @@ Before Slack there was IRC. There still is IRC, but Slack is more popular. What 
 
 * http://whatthefuck.computer/blog/2015/11/01/on-the-balkinization-of-my-chat-communities/
 
-Saving relevant quotes from #comminuty-development before there are lost to the aether (ok, it's pretty much just @seancorfield at the moment):
+##### Saving relevant quotes from #comminuty-development before there are lost to the aether (ok, it's pretty much just @seancorfield at the moment):
 
 @seancorfield "A couple of Slacks I'm on have tried full-on IRC bridges and they're an ugly experience (for both sides) since they have to fake the to/from accounts in bridged messages and they don't will any of the rich formatting or multimedia on the Slack side."
 
