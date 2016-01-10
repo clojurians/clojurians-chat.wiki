@@ -32,4 +32,4 @@ Who gets to act as a chat moderator?
 
 #Q7
 
-What to what Code of Conduct will we hold participants and use for resolving disputes?
+What to what Code of Conduct will we hold participants and use for resolving disputes? See also [Q6](#Q6)
