@@ -4,6 +4,12 @@ The folks that are working on client issues are probably going to need space for
 
 # iOS
 
+- Is it possible to use react-native with clojurescript to do this?
+
 # Android
 
+- Is it possible to use react-native with clojurescript to do this?
+
 # Electron
+
+- Ideally the Web code-base should be usable for the Electron client, should be a simple matter of tweaking a build script and some configs. If we need to implement the client separately for Web and Electron, we're Doing It Wrong.
