@@ -79,6 +79,7 @@ such proprietary platforms.
 
 - Mobile clients (arguable should be in the main goals)
 - Reactji Performance Art (see pkobrien for examples)
+- [Identicons](https://en.wikipedia.org/wiki/Identicon) or [similar](https://robohash.org/) so people without custom avatars can still be easily distinguished
 - ???
 
 ## Practical Considerations
