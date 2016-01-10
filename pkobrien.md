@@ -2,4 +2,4 @@ Community is important to me because I've been programming for 30 years and I've
 
 I'm not entirely sure what I will volunteer to do. I know I can't write a lot of code for this project. I lack the expertise and my focus is elsewhere with another project I'm already working on. But I can certainly render an opinion, try out the system as it is built, create wiki pages. Who knows. I'm not really sure yet. But I'm interested and excited and glad to be here. You are all awesome people.
 
-And I can always come back here later and say more, or less.
+Feel free to create your own personal page, if you want.
