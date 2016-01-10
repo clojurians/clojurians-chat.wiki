@@ -25,6 +25,7 @@ such proprietary platforms.
   - Direct messages
   - Avatars
   - Emoji
+  - Reactji
   - File uploads
   - Code highlighting
   - Easy signup workflow
@@ -43,6 +44,7 @@ such proprietary platforms.
 ## Nice-to-haves
 
 - Mobile clients (arguable should be in the main goals)
+- Reactji Performance Art (see pkobrien for examples)
 - ???
 
 ## Practical Considerations
