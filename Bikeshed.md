@@ -11,6 +11,7 @@ Green
 ---
 
     (defn normal-abs-rgb []
+    "Returns an RGBA color based on the absolute value of the ortho-normal of the polygon face."
       (fn [mesh]
         (let [fc (fn [mesh face]
                    (let [[r g b] (mapv mu/abs (mf/normal face))
