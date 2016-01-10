@@ -36,3 +36,9 @@ Who gets to act as a chat moderator?
 #Q7
 
 What to what Code of Conduct will we hold participants and use for resolving disputes? See also [Q6](#Q6)
+
+See the existing [Code of Conduct](/Code-Of-Conduct)
+
+#Q8
+
+What is the choice/succession mechanism for administrators?
