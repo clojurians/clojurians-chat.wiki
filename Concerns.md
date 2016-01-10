@@ -25,3 +25,11 @@ I think that the history of IRC servers and IRC drama is evidence enough that if
 I understand that we want a low friction "newcommer first join" UX, but I think this does also need to be weighed with the potential for abuse.
 
 ---
+
+Who gets to act as a chat moderator?
+
+---
+
+What to what Code of Conduct will we hold participants and use for resolving disputes?
+
+---
