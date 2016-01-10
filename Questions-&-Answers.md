@@ -30,7 +30,7 @@ A: ? (also, see the [IRC page](https://github.com/clojurians/clojurians-chat/wik
 
 Q: Why don't we just create a comparable UX over IRC?
 
-A: ?
+A: see the [IRC page](https://github.com/clojurians/clojurians-chat/wiki/IRC)
 
 ---
 
