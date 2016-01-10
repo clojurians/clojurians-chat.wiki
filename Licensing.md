@@ -1,5 +1,9 @@
 Placeholder for license discussion issues.
 
+# This App
+
+How is this app going to be licensed? Is anyone going to try to make a business out of this?
+
 # Datomic
 
 * some concerns expressed in discussion around possibly using Datomic
