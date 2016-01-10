@@ -24,3 +24,9 @@ I gave up on the Rust IRC community because they seemed unable to prevent spammi
 "I would be interested in seeing why people have latched onto Slack vs. IRC." — mostly because of the issues with IRC I listed above, which Slack does not suffer."
 
 @shaun-manhood "Yeah, that's my main reason as well - I kept thinking of going on the IRC channel but never wanted to put in the effort."
+
+# IRC Bridge
+
+Just because one implementation of a bridge does not handle multimedia integration very well does not mean that all possible bridge implementations would suffer the same.
+
+​Also, "fake handles" might not be an issue: why not just clone whichever handle the person is using on whichever side to the other side (unless there is a collision and then just append _N)?
