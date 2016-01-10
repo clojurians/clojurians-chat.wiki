@@ -43,6 +43,7 @@ If you feel like you have a stake in this effort please add your name to this li
 * [chrishowejones](https://github.com/chrishowejones)
 * [donmullen](https://github.com/donmullen)
 * [lfn3 (Liam)](https://github.com/lfn3)
+* [jaredly](https://github.com/jaredly)
 * you... ?
 
 
