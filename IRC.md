@@ -30,3 +30,9 @@ I gave up on the Rust IRC community because they seemed unable to prevent spammi
 Just because one implementation of a bridge does not handle multimedia integration very well does not mean that all possible bridge implementations would suffer the same.
 
 ​Also, "fake handles" might not be an issue: why not just clone whichever handle the person is using on whichever side to the other side (unless there is a collision and then just append _N)?
+
+# IRC vs something else
+
+Discussion from HN here: https://news.ycombinator.com/item?id=10494224
+
+See also: https://twitter.com/patio11/status/660931499680657409
