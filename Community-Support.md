@@ -6,7 +6,7 @@ I've been noticing some patterns in the help that I give people on Slack/Chat. S
 
 * inviting people I know to come join in on a conversation
 
-* encouraging non-default avatars, whether real pictures or made up graphics (what's a better way to say that?), so that the person becomes recognized as a unique and distinctive individual
+* encouraging non-default avatars, whether real pictures or some identifying graphic, so that the person becomes recognized as a unique and distinctive individual
 
 I think these are important and useful patterns to make sure the new system has and maybe even to optimize since they occur frequently and enhance the user experience.
 
