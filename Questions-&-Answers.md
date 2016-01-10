@@ -16,9 +16,7 @@ A: The cost is prohibitive and against the ideals of the community, which includ
 
 Q: We don't really need archives, do we? They're nice, but not necessary.
 
-A: ?
-
-quote from pkobrien in the #community-development slack channel "The businesses that would and could provide financial support have the greatest need for certain features like archiving of public discussion, archiving of private messages, ease of working with uploaded files (like error logs and screenshots for tech support). Since meeting their needs only improves the system to the benefit of the entire community I have no problem with making those features a priority in any evaluation."
+A: quote from pkobrien in the #community-development slack channel "The businesses that would and could provide financial support have the greatest need for certain features like archiving of public discussion, archiving of private messages, ease of working with uploaded files (like error logs and screenshots for tech support). Since meeting their needs only improves the system to the benefit of the entire community I have no problem with making those features a priority in any evaluation."
 
 ---
 
