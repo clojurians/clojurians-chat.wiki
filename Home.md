@@ -1,4 +1,4 @@
-All Clojurians are welcome to participate in the development of a chat app to help mitigate the risk of no longer being able to use Slack.
+All Clojurians are welcome to participate in the development of a chat app to help mitigate the risk of no longer being able to use Slack: [Slackpocalypse](https://github.com/clojurians/clojurians-chat/wiki/Slackpocalypse)
 
 ## What is this?
 
