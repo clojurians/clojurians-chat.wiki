@@ -53,6 +53,7 @@ If you feel like you have a stake in this effort please add your name to this li
 * [arrdem](https://github.com/arrdem)
 * [johanatan] (https://github.com/johanatan)
 * [mitchelkuijpers] (https://github.com/mitchelkuijpers)
+* [gtrak] (https://github.com/gtrak)
 * you... ?
 
 
