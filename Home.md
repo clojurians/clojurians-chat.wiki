@@ -54,6 +54,7 @@ If you feel like you have a stake in this effort please add your name to this li
 * [johanatan] (https://github.com/johanatan)
 * [mitchelkuijpers] (https://github.com/mitchelkuijpers)
 * [gtrak] (https://github.com/gtrak)
+* [plexus] (https://github.com/plexus)
 * you... ?
 
 
