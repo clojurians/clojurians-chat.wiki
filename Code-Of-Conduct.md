@@ -1,3 +1,5 @@
+This is a historical version. The official version is under git as part of the website repo: https://github.com/clojurians/community-development/blob/master/Code-of-Conduct.md
+
 # Clojurians Community Code of Conduct
 
 ## Harassment (Quick Version)
